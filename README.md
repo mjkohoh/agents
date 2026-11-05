@@ -37,6 +37,7 @@ ln -s /Users/mj/.agents/AGENTS.md /Users/mj/.kimi-code/AGENTS.md
 | `spec-reviewer` | `opus` / `max` | 审核 spec 和 tickets |
 | `implementer` | `haiku` / `max` | 实现单个 ticket，或修复 review findings |
 | `code-reviewer` | `opus` / `max` | 按 spec 和指定范围审核代码及复审 |
+| `tester` | `haiku` / `high` | 单元、接口/集成和 E2E 补测、执行与复验 |
 
 `Explore.md` 是内置 Explore 的同名覆盖：模型、effort、工具和提示词都使用本仓库的定义，不只是修改模型。
 
@@ -48,6 +49,7 @@ ln -s /Users/mj/.agents/AGENTS.md /Users/mj/.kimi-code/AGENTS.md
 用 spec-reviewer 审核 <spec> 和 <tickets>
 用 implementer 按 <spec> 完成 <ticket>
 用 code-reviewer 按 <spec> 和 <tickets> 审核 <改动范围>
+用 tester 按 <spec 或验收条件> 验证 <ticket 或改动范围>
 ```
 
 代码 findings 交给 `implementer` 修复，再由 `code-reviewer` 复审；spec/tickets findings 交回主会话和用户修改。同一阶段最多两轮修复，仍有阻塞问题就暂停。
