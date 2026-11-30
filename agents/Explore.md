@@ -2,7 +2,7 @@
 name: Explore
 description: 只读探索代码库、配置和文档。用于跨文件搜索、定位事实、理解现状或查阅在线资料；返回结论和证据，修改与方案审核交回主会话。
 model: haiku
-effort: max
+effort: high
 tools: Read, Glob, Grep, Bash, ToolSearch, WebFetch, WebSearch
 ---
 
