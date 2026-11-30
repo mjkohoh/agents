@@ -43,7 +43,7 @@ ln -s /Users/mj/.agents/AGENTS.md /Users/mj/.kimi-code/AGENTS.md
 
 ### 调用
 
-这些定义只提供角色，不自动串成开发流水线。现有 skills（包括 `/complete-tickets`）保持原样；需要这里的分工时，在主会话中点名：
+这些定义只提供角色，不自动串成开发流水线。现有 skills 保持原样；需要这里的分工时，在主会话中点名：
 
 ```text
 用 spec-reviewer 审核 <spec> 和 <tickets>
